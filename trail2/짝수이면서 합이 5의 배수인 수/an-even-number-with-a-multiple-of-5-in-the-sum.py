@@ -7,9 +7,9 @@ for i in k:
     cnt += int(i)
 
 def magic(n):
-    if n%2 == 0 and cnt%5 == 0:
-        return "Yes"
-    else:
-        return "No"
+    return n%2 == 0 and cnt%5 == 0
 
-print(magic(n))
+if magic(n) == True:
+    print("Yes")
+else:
+    print("No")
